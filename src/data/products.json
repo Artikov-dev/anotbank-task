@@ -1,0 +1,146 @@
+[
+  {
+    "id": "prod_1",
+    "name": "CloudScale Pro",
+    "brand": "TechFlow",
+    "price": "$29/mo",
+    "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&q=80&w=300&h=300",
+    "shortSpecs": "Enterprise-grade cloud hosting with 99.99% uptime.",
+    "specs": {
+      "Brand": "TechFlow",
+      "Price": "$29/mo",
+      "Screen Size": "N/A",
+      "Memory": "16 GB RAM",
+      "Storage": "500 GB NVMe",
+      "Camera": "N/A",
+      "Battery": "N/A",
+      "Operating System": "Linux"
+    }
+  },
+  {
+    "id": "prod_2",
+    "name": "NovaPhone X",
+    "brand": "Nova",
+    "price": "$999",
+    "image": "https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&q=80&w=300&h=300",
+    "shortSpecs": "Flagship smartphone with next-gen AI capabilities.",
+    "specs": {
+      "Brand": "Nova",
+      "Price": "$999",
+      "Screen Size": "6.7\" OLED",
+      "Memory": "12 GB RAM",
+      "Storage": "256 GB",
+      "Camera": "108 MP",
+      "Battery": "5000 mAh",
+      "Operating System": "Android 14"
+    }
+  },
+  {
+    "id": "prod_3",
+    "name": "ZenBook Ultra",
+    "brand": "Aura",
+    "price": "$1299",
+    "image": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&q=80&w=300&h=300",
+    "shortSpecs": "Ultra-thin laptop for creators and developers.",
+    "specs": {
+      "Brand": "Aura",
+      "Price": "$1299",
+      "Screen Size": "14\" Mini-LED",
+      "Memory": "16 GB RAM",
+      "Storage": "1 TB SSD",
+      "Camera": "1080p Web",
+      "Battery": "70 Wh",
+      "Operating System": "Windows 11"
+    }
+  },
+  {
+    "id": "prod_4",
+    "name": "NovaPhone 14",
+    "brand": "Nova",
+    "price": "$799",
+    "image": "https://images.unsplash.com/photo-1505156868547-9b49f4df4e04?auto=format&fit=crop&w=300&q=80",
+    "shortSpecs": "The perfect balance of power and price.",
+    "specs": {
+      "Brand": "Nova",
+      "Price": "$799",
+      "Screen Size": "6.1\" OLED",
+      "Memory": "8 GB RAM",
+      "Storage": "128 GB",
+      "Camera": "48 MP",
+      "Battery": "4000 mAh",
+      "Operating System": "Android 14"
+    }
+  },
+  {
+    "id": "prod_5",
+    "name": "Pixel Pro 8",
+    "brand": "Google",
+    "price": "$999",
+    "image": "https://images.unsplash.com/photo-1523206489230-c012c64b2b48?auto=format&fit=crop&w=300&q=80",
+    "shortSpecs": "Pure Android experience with unmatched photography.",
+    "specs": {
+      "Brand": "Google",
+      "Price": "$999",
+      "Screen Size": "6.7\" OLED",
+      "Memory": "12 GB RAM",
+      "Storage": "256 GB",
+      "Camera": "50 MP",
+      "Battery": "5050 mAh",
+      "Operating System": "Android 14"
+    }
+  },
+  {
+    "id": "prod_6",
+    "name": "Quantum Tablet",
+    "brand": "TechFlow",
+    "price": "$649",
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?auto=format&fit=crop&q=80&w=300&h=300",
+    "shortSpecs": "Your digital canvas for ultimate productivity.",
+    "specs": {
+      "Brand": "TechFlow",
+      "Price": "$649",
+      "Screen Size": "11\" Liquid Retina",
+      "Memory": "8 GB RAM",
+      "Storage": "256 GB",
+      "Camera": "12 MP",
+      "Battery": "8000 mAh",
+      "Operating System": "Tablet OS"
+    }
+  },
+  {
+    "id": "prod_7",
+    "name": "SoundMax Pro",
+    "brand": "Aura",
+    "price": "$299",
+    "image": "https://images.unsplash.com/photo-1618366712010-f4ae9c647dcb?auto=format&fit=crop&q=80&w=300&h=300",
+    "shortSpecs": "Noise-cancelling over-ear headphones.",
+    "specs": {
+      "Brand": "Aura",
+      "Price": "$299",
+      "Screen Size": "N/A",
+      "Memory": "N/A",
+      "Storage": "N/A",
+      "Camera": "N/A",
+      "Battery": "30 Hours",
+      "Operating System": "N/A"
+    }
+  },
+  {
+    "id": "prod_8",
+    "name": "ZenBook Flex",
+    "brand": "Aura",
+    "price": "$1499",
+    "image": "https://images.unsplash.com/photo-1611186871348-b1ce696e52c9?w=300&h=300&fit=crop",
+    "shortSpecs": "Convertible 2-in-1 laptop with stylus support.",
+    "specs": {
+      "Brand": "Aura",
+      "Price": "$1499",
+      "Screen Size": "13.4\" OLED",
+      "Memory": "16 GB RAM",
+      "Storage": "512 GB SSD",
+      "Camera": "1080p Web",
+      "Battery": "60 Wh",
+      "Operating System": "Windows 11"
+    }
+  }
+]
